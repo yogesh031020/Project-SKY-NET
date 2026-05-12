@@ -38,4 +38,4 @@ Develop a decentralized collision avoidance system that allows individual UAVs t
 
 ---
 **Developed by Yogesh E S**  
-*Senior Aerospace Portfolio - Project #5*
+*Aerospace Portfolio - Project #5*
